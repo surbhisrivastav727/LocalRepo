@@ -18,6 +18,7 @@
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/surbhisrivastav727/LocalRepo/tree/master/0053-maximum-subarray) |
+| [3979-maximum-valid-pair-sum](https://github.com/surbhisrivastav727/LocalRepo/tree/master/3979-maximum-valid-pair-sum) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -26,4 +27,8 @@
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/surbhisrivastav727/LocalRepo/tree/master/0053-maximum-subarray) |
+## Enumeration
+|  |
+| ------- |
+| [3979-maximum-valid-pair-sum](https://github.com/surbhisrivastav727/LocalRepo/tree/master/3979-maximum-valid-pair-sum) |
 <!---LeetCode Topics End-->
