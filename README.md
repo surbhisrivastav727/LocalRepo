@@ -19,6 +19,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/surbhisrivastav727/LocalRepo/tree/master/0001-two-sum) |
 | [0053-maximum-subarray](https://github.com/surbhisrivastav727/LocalRepo/tree/master/0053-maximum-subarray) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/surbhisrivastav727/LocalRepo/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [3979-maximum-valid-pair-sum](https://github.com/surbhisrivastav727/LocalRepo/tree/master/3979-maximum-valid-pair-sum) |
 ## Divide and Conquer
 |  |
@@ -36,4 +37,12 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/surbhisrivastav727/LocalRepo/tree/master/0001-two-sum) |
+## Two Pointers
+|  |
+| ------- |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/surbhisrivastav727/LocalRepo/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+## Binary Search
+|  |
+| ------- |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/surbhisrivastav727/LocalRepo/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 <!---LeetCode Topics End-->
