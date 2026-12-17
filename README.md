@@ -20,6 +20,7 @@
 | [0001-two-sum](https://github.com/surbhisrivastav727/LocalRepo/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/surbhisrivastav727/LocalRepo/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0053-maximum-subarray](https://github.com/surbhisrivastav727/LocalRepo/tree/master/0053-maximum-subarray) |
+| [0088-merge-sorted-array](https://github.com/surbhisrivastav727/LocalRepo/tree/master/0088-merge-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/surbhisrivastav727/LocalRepo/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [3979-maximum-valid-pair-sum](https://github.com/surbhisrivastav727/LocalRepo/tree/master/3979-maximum-valid-pair-sum) |
 ## Divide and Conquer
@@ -42,9 +43,14 @@
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/surbhisrivastav727/LocalRepo/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0088-merge-sorted-array](https://github.com/surbhisrivastav727/LocalRepo/tree/master/0088-merge-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/surbhisrivastav727/LocalRepo/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 ## Binary Search
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/surbhisrivastav727/LocalRepo/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+## Sorting
+|  |
+| ------- |
+| [0088-merge-sorted-array](https://github.com/surbhisrivastav727/LocalRepo/tree/master/0088-merge-sorted-array) |
 <!---LeetCode Topics End-->
