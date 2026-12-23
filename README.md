@@ -25,6 +25,7 @@
 | [0075-sort-colors](https://github.com/surbhisrivastav727/LocalRepo/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/surbhisrivastav727/LocalRepo/tree/master/0088-merge-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/surbhisrivastav727/LocalRepo/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0209-minimum-size-subarray-sum](https://github.com/surbhisrivastav727/LocalRepo/tree/master/0209-minimum-size-subarray-sum) |
 | [0977-squares-of-a-sorted-array](https://github.com/surbhisrivastav727/LocalRepo/tree/master/0977-squares-of-a-sorted-array) |
 | [3979-maximum-valid-pair-sum](https://github.com/surbhisrivastav727/LocalRepo/tree/master/3979-maximum-valid-pair-sum) |
 ## Divide and Conquer
@@ -57,6 +58,7 @@
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/surbhisrivastav727/LocalRepo/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0209-minimum-size-subarray-sum](https://github.com/surbhisrivastav727/LocalRepo/tree/master/0209-minimum-size-subarray-sum) |
 ## Sorting
 |  |
 | ------- |
@@ -73,4 +75,12 @@
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/surbhisrivastav727/LocalRepo/tree/master/0075-sort-colors) |
+## Sliding Window
+|  |
+| ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/surbhisrivastav727/LocalRepo/tree/master/0209-minimum-size-subarray-sum) |
+## Prefix Sum
+|  |
+| ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/surbhisrivastav727/LocalRepo/tree/master/0209-minimum-size-subarray-sum) |
 <!---LeetCode Topics End-->
